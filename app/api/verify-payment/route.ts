@@ -78,21 +78,32 @@ export async function POST(req: Request) {
       }
     }
 
-    // Fire and forget — never await these
-    if (process.env.RESEND_API_KEY && !process.env.RESEND_API_KEY.includes('placeholder')) {
-        sendConfirmationEmail({
-          name,
-          email: notes.email,
-          category: notes.category,
-          city: notes.city,
-          amountDisplay,
-          razorpayPaymentId: razorpay_payment_id,
-        }).catch(console.error)
+    // In Vercel serverless, we MUST await these, otherwise the function dies immediately
+    // and the emails/sheets never send. We use Promise.allSettled to run them concurrently.
+    const backgroundTasks: Promise<unknown>[] = []
 
-        sendAdminNotification(registration).catch(console.error)
+    if (process.env.RESEND_API_KEY && !process.env.RESEND_API_KEY.includes('placeholder')) {
+        backgroundTasks.push(
+          sendConfirmationEmail({
+            name,
+            email: notes.email,
+            category: notes.category,
+            city: notes.city,
+            amountDisplay,
+            razorpayPaymentId: razorpay_payment_id,
+          }).catch(err => console.error('Email error:', err))
+        )
+
+        backgroundTasks.push(
+          sendAdminNotification(registration).catch(err => console.error('Admin email error:', err))
+        )
     }
     
-    appendToSheet(registration).catch(console.error)
+    backgroundTasks.push(
+      appendToSheet(registration).catch(err => console.error('Sheets error:', err))
+    )
+
+    await Promise.allSettled(backgroundTasks)
 
     return NextResponse.json({
       success: true,
