@@ -127,8 +127,8 @@ export default function InlineRegForm({ defaultCategorySlug = '', defaultCitySlu
           const verifyData = await verifyRes.json();
 
           if (verifyRes.ok && verifyData.success) {
-            // Intentionally bypassing closeModal() so the loading overlay 
-            // traps the screen seamlessly until the Thank You page finishes loading.
+            // Close the modal so the global overlay goes away, then route.
+            closeModal();
             router.push(
               `/thank-you?name=${encodeURIComponent(verifyData.name)}&category=${encodeURIComponent(verifyData.category)}&city=${encodeURIComponent(verifyData.city)}&paymentId=${verifyData.paymentId}&amount=${encodeURIComponent(verifyData.amount)}`
             );
