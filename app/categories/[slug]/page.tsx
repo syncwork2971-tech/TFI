@@ -21,10 +21,22 @@ export default function CategoryDetail({ params }: { params: { slug: string } })
     <main className="bg-background min-h-screen pb-24">
       {/* Hero Header */}
       <section className="relative pt-32 pb-20 overflow-hidden border-b border-border bg-surface">
-        <div className="absolute inset-0 opacity-20">
-          <Image src={category.image} alt={category.title} fill className="object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
+        {/* Mobile Image Background (Hidden on Desktop) */}
+        <div className="absolute inset-0 opacity-25 md:hidden">
+          <Image src={category.image} alt={category.title} fill className="object-cover object-top" />
         </div>
+
+        {/* Desktop Textured Background (Hidden on Mobile) */}
+        <div 
+          className="absolute inset-0 hidden md:block opacity-10"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23D4AF37' fill-opacity='1' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Ccircle cx='13' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E")`,
+          }}
+        />
+        <div className="absolute inset-0 hidden md:block bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-gold/10 via-background/80 to-background" />
+
+        {/* Universal Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent md:bg-transparent" />
         <div className="container mx-auto px-4 relative z-10">
           {/* Breadcrumb */}
           <div className="flex items-center gap-2 text-sm text-muted font-accent tracking-wider mb-8">

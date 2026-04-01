@@ -30,8 +30,8 @@ export default function CitiesGrid() {
 
         {/* Cities Grid - 1 Col Mobile -> 2 Col Tablet -> 3 Col Desktop */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {cities.map((city) => (
-            <CityCard key={city.slug} city={city} />
+          {cities.map((city, index) => (
+            <CityCard key={city.slug} city={city} index={index} />
           ))}
         </div>
 

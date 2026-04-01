@@ -21,8 +21,8 @@ export default function CitiesPage() {
 
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {activeCities.map((city) => (
-            <CityCard key={city.slug} city={city} />
+          {activeCities.map((city, index) => (
+            <CityCard key={city.slug} city={city} index={index} />
           ))}
         </div>
       </div>

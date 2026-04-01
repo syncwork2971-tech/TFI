@@ -14,25 +14,26 @@ interface CategoryCardProps {
     price: number;
     ageGroup: string;
   };
+  showPrice?: boolean; // default true — set false on home page
 }
 
-export default function CategoryCard({ category }: CategoryCardProps) {
+export default function CategoryCard({ category, showPrice = true }: CategoryCardProps) {
   const { openModal } = useRegistration();
   const displayPrice = `₹${(category.price / 100).toLocaleString('en-IN')}`;
 
   return (
     <div className="group bg-surface border border-border rounded overflow-hidden hover:border-gold/50 transition-colors flex flex-col h-full shadow-lg">
 
-      {/* Image Area */}
-      <Link href={`/categories/${category.slug}`} className="relative h-64 w-full block overflow-hidden">
+      {/* Image Area — portrait 3:4 to match the official category posters */}
+      <Link href={`/categories/${category.slug}`} className="relative w-full block overflow-hidden" style={{ aspectRatio: '3/4' }}>
         <Image
           src={category.image}
           alt={category.title}
           fill
-          className="object-cover group-hover:scale-105 transition-transform duration-500"
-          sizes="(max-width: 768px) 100vw, 33vw"
+          className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-80" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
         <div className="absolute bottom-4 left-4">
           <span className="bg-gold text-black text-xs font-bold px-2 py-1 uppercase tracking-wider font-accent">
             {category.tagline}
@@ -46,11 +47,18 @@ export default function CategoryCard({ category }: CategoryCardProps) {
           <Link href={`/categories/${category.slug}`}>{category.title}</Link>
         </h3>
 
-        <div className="flex items-center gap-2 mb-4">
-          <span className="text-sm text-gold-light font-medium">{displayPrice}</span>
-          <span className="text-muted text-xs">•</span>
-          <span className="text-muted text-xs">{category.ageGroup}</span>
-        </div>
+        {showPrice && (
+          <div className="flex items-center gap-2 mb-4">
+            <span className="text-sm text-gold-light font-medium">{displayPrice}</span>
+            <span className="text-muted text-xs">•</span>
+            <span className="text-muted text-xs">{category.ageGroup}</span>
+          </div>
+        )}
+        {!showPrice && (
+          <div className="mb-4">
+            <span className="text-muted text-xs">{category.ageGroup}</span>
+          </div>
+        )}
 
         <p className="text-muted text-sm leading-relaxed mb-6 flex-grow">
           {category.shortDesc}

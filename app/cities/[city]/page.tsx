@@ -1,5 +1,4 @@
 import { siteConfig } from '@/lib/site.config';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ChevronRight, MapPin, CalendarDays } from 'lucide-react';
 import CategoryCard from '@/components/shared/CategoryCard';
@@ -20,9 +19,18 @@ export default function CityDetail({ params }: { params: { city: string } }) {
   return (
     <main className="bg-background min-h-screen pb-24">
       {/* Hero Header */}
-      <section className="relative h-[50vh] min-h-[400px] overflow-hidden">
-        <Image src={city.image} alt={city.name} fill className="object-cover" priority />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-black/40" />
+      <section className="relative h-[50vh] min-h-[400px] overflow-hidden border-b border-border bg-surface">
+        {/* Textured Background (All Screens) */}
+        <div 
+          className="absolute inset-0 opacity-10"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23D4AF37' fill-opacity='1' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Ccircle cx='13' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E")`,
+          }}
+        />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-gold/10 via-background/80 to-background" />
+
+        {/* Universal Gradient Overlay */}
+        <div className="absolute inset-0 bg-transparent" />
         
         <div className="container mx-auto px-4 relative z-10 h-full flex flex-col justify-end pb-16">
           <div className="flex items-center gap-2 text-sm text-white/70 font-accent tracking-wider mb-6">

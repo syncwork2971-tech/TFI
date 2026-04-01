@@ -14,10 +14,10 @@ export default function CategoriesGrid() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div>
             <h2 className="font-display font-bold text-4xl md:text-5xl text-white mb-4">
-              Competition Categories
+              TFI Prestigious Titles
             </h2>
             <p className="text-muted text-lg max-w-2xl">
-              Choose your stage. With 8 elite categories spanning fashion, talent, fitness, and business, there&apos;s a platform for every ambition.
+              Choose your stage. With 8 Prestigious Titles spanning fashion, talent, fitness, and business, there&apos;s a platform for every ambition.
             </p>
           </div>
           <Link
@@ -31,7 +31,7 @@ export default function CategoriesGrid() {
         {/* Categories Grid - 1 Col Mobile -> 2 Col Tablet -> 4 Col Desktop */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {categories.map((category) => (
-            <CategoryCard key={category.slug} category={category} />
+            <CategoryCard key={category.slug} category={category} showPrice={false} />
           ))}
         </div>
 

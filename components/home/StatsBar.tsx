@@ -45,7 +45,7 @@ export default function StatsBar() {
   return (
     <section className="py-16 bg-background border-y border-border">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-4 divide-y md:divide-y-0 md:divide-x divide-border">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-12 md:gap-4 divide-y md:divide-y-0 md:divide-x divide-border">
           {stats.map((stat) => (
             <div key={stat.label} className="flex flex-col items-center justify-center text-center pt-8 md:pt-0 first:pt-0">
               <AnimatedCounter value={stat.value} suffix={stat.suffix} />

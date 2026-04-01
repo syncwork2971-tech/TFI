@@ -36,6 +36,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: siteConfig.seo.twitterHandle,
   },
+  icons: {
+    icon: '/images/favicon.png',
+  }
 };
 
 export default function RootLayout({

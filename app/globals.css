@@ -24,3 +24,18 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-cormorant), serif;
 }
+
+/* ── Registrations Ticker ────────────────────────────────────────────────── */
+@keyframes ticker-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.top-strip-track {
+  animation: ticker-scroll 38s linear infinite;
+  will-change: transform;
+}
+
+.top-strip-root:hover .top-strip-track {
+  animation-play-state: paused;
+}

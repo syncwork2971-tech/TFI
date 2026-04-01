@@ -98,7 +98,7 @@ export default function Header() {
               <Link href="/gallery" className="text-sm font-medium hover:text-gold transition-colors tracking-wide">
                 Gallery
               </Link>
-              <Link href="/" className="text-sm font-medium hover:text-gold transition-colors tracking-wide">
+              <Link href="/my-registrations" className="text-sm font-medium hover:text-gold transition-colors tracking-wide">
                 My Registrations
               </Link>
               <Link href="/contact" className="text-sm font-medium hover:text-gold transition-colors tracking-wide">

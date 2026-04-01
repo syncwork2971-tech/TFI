@@ -74,18 +74,26 @@ export default function AboutPage() {
       </section>
 
       {/* Media Partners & Sponsors combined directly in page */}
-      <div className="py-12 bg-surface-2 border-y border-border">
-        <div className="container mx-auto px-4 mb-4 text-center">
-          <h4 className="font-accent tracking-widest text-gold text-sm uppercase">Official Media Partners</h4>
+      {siteConfig.mediaPartners.enabled && (
+        <div className="py-12 bg-surface-2 border-y border-border">
+          <div className="container mx-auto px-4 mb-4 text-center">
+            <h4 className="font-accent tracking-widest text-gold text-sm uppercase">Official Media Partners</h4>
+          </div>
+          <LogoStrip items={siteConfig.mediaPartners.items} speed="normal" />
         </div>
-        <LogoStrip items={siteConfig.mediaPartners} speed="normal" />
-      </div>
-      <div className="py-12 bg-background">
-        <div className="container mx-auto px-4 mb-4 text-center">
-          <h4 className="font-accent tracking-widest text-gold text-sm uppercase">Our Sponsors</h4>
+      )}
+      {siteConfig.sponsors.enabled && (
+        <div className="py-12 bg-background">
+          <div className="container mx-auto px-4 mb-4 text-center">
+            <h4 className="font-accent tracking-widest text-gold text-sm uppercase">Our Sponsors</h4>
+          </div>
+          <LogoStrip 
+            items={siteConfig.sponsors.items} 
+            isStatic={true}
+            noFade={true}
+          />
         </div>
-        <LogoStrip items={siteConfig.sponsors} speed="slow" />
-      </div>
+      )}
 
       {/* Registration CTA */}
       <section className="py-20 bg-surface border-t border-border">

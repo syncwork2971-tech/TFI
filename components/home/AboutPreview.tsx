@@ -1,42 +1,47 @@
-
 import { siteConfig } from '@/lib/site.config';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export default function AboutPreview() {
   const { about } = siteConfig;
 
   return (
-    <section className="py-24 bg-surface">
+    <section className="py-16 md:py-24 bg-surface">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-10 lg:gap-20 items-center">
 
           {/* Left Text */}
-          <div>
-            <div className="inline-block px-4 py-1.5 rounded-full border border-gold/30 bg-gold/10 text-gold text-xs font-bold font-accent tracking-widest mb-6">
+          <div className="order-2 lg:order-1 text-center lg:text-left">
+            <div className="inline-block px-3 py-1 rounded-full border border-gold/30 bg-gold/10 text-gold text-[10px] md:text-xs font-bold font-accent tracking-widest mb-6">
               {about.badgeText}
             </div>
-            <h2 className="font-display font-bold text-4xl md:text-5xl text-white mb-6">
+            <h2 className="font-display font-bold text-3xl md:text-5xl text-white mb-4 md:mb-6 uppercase tracking-wider leading-tight">
               {about.heading}
             </h2>
-            <h3 className="font-body text-lg md:text-2xl text-gold-light mb-8">
+            <h3 className="font-body text-base md:text-2xl text-gold-light mb-6 md:mb-8 font-light italic">
               {about.subheading}
             </h3>
-            <p className="text-muted leading-relaxed mb-8 md:text-lg">
+            <p className="text-muted leading-relaxed mb-8 md:mb-10 text-sm md:text-lg font-light">
               {about.body}
             </p>
-            <Link 
-              href="/about" 
-              className="inline-block px-8 py-3 bg-white text-black font-accent tracking-wider hover:bg-gray-200 transition-colors rounded text-center"
+            <Link
+              href="/about"
+              className="inline-block px-8 py-3 md:px-10 md:py-4 bg-white text-black font-accent tracking-widest font-bold hover:bg-gold hover:text-black transition-all duration-300 rounded shadow-lg hover:shadow-gold/20 text-xs md:text-base"
             >
               READ MORE
             </Link>
           </div>
 
-          {/* Right Placeholder Image (Since specific brand image was not provided yet) */}
-          <div className="relative h-[400px] md:h-[500px] w-full rounded overflow-hidden border border-border bg-surface-2 flex items-center justify-center">
-            {/* The client can put their specific about image here */}
-            <span className="font-display font-bold text-9xl text-white/5 uppercase">TFI</span>
-            <div className="absolute inset-0 bg-gradient-to-br from-gold/5 to-transparent" />
+          {/* Right Poster Image */}
+          <div className="order-1 lg:order-2 relative aspect-[3/4] md:aspect-[4/3] w-full max-w-md mx-auto lg:max-w-none rounded overflow-hidden group">
+            <Image
+              src="/images/Universal.webp"
+              alt="Trend Fusion India Universal Poster"
+              fill
+              className="object-contain transition-transform duration-1000 group-hover:scale-105"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              priority
+            />
           </div>
 
         </div>
