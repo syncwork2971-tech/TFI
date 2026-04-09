@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ChevronRight, Calendar, Users, Target } from 'lucide-react';
 import CategoryCard from '@/components/shared/CategoryCard';
 import InlineRegForm from '@/components/registration/InlineRegForm';
+import CategoryGallery from '@/components/category/CategoryGallery';
 import { notFound } from 'next/navigation';
 
 export function generateStaticParams() {
@@ -12,7 +13,7 @@ export function generateStaticParams() {
 
 export default function CategoryDetail({ params }: { params: { slug: string } }) {
   const category = siteConfig.categories.find(c => c.slug === params.slug);
-  
+
   if (!category) return notFound();
 
   const otherCategories = siteConfig.categories.filter((c) => c.slug !== category.slug && c.active);
@@ -27,7 +28,7 @@ export default function CategoryDetail({ params }: { params: { slug: string } })
         </div>
 
         {/* Desktop Textured Background (Hidden on Mobile) */}
-        <div 
+        <div
           className="absolute inset-0 hidden md:block opacity-10"
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23D4AF37' fill-opacity='1' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Ccircle cx='13' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E")`,
@@ -65,7 +66,7 @@ export default function CategoryDetail({ params }: { params: { slug: string } })
       <section className="py-16">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="space-y-12">
-            
+
             <div className="space-y-12">
               <div className="bg-surface border border-gold/10 rounded p-8 flex flex-col gap-6">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 divide-y sm:divide-y-0 sm:divide-x divide-border">
@@ -95,6 +96,14 @@ export default function CategoryDetail({ params }: { params: { slug: string } })
               <InlineRegForm defaultCategorySlug={category.slug} />
             </div>
           </div>
+        </div>
+
+        {/* Category-Specific Gallery — Moved out of max-w-4xl to be wider */}
+        <div className="container mx-auto px-4 mt-16">
+          <CategoryGallery
+            images={(category as Record<string, unknown>).gallery as string[] || []}
+            categoryTitle={category.title}
+          />
         </div>
       </section>
 

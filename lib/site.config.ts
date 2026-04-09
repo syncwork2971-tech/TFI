@@ -42,6 +42,15 @@ export const siteConfig = {
       extraFields: [],
       order: 1,
       active: true,
+      gallery: [
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272116/VR_08276_gucahr.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271946/VR_08375_ombptv.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271937/VR_08374_tcer1r.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271904/VR_08386_b3s3jo.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271893/VR_08362_ba8kzh.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271882/VR_08278_bhb69m.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272086/VR_08274_lsa4gu.webp',
+      ],
     },
     {
       slug: 'mr-tfi',
@@ -57,6 +66,16 @@ export const siteConfig = {
       extraFields: [],
       order: 2,
       active: true,
+      gallery: [
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271690/VR_08416_ezljf5.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271809/VR_08450_fvtie2.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271648/VR_08408_gaj7wx.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271645/VR_08415_p6mzx2.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271610/VR_08413_fc2cxw.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271971/VR_08403_kmfcu8.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271715/VR_08460_o8x5rq.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271712/VR_08467_xqyn7e.webp',
+      ],
     },
     {
       slug: 'mrs-tfi',
@@ -72,6 +91,12 @@ export const siteConfig = {
       extraFields: [],
       order: 3,
       active: true,
+      gallery: [
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272047/VR_08226_tpphc4.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272013/VR_08242_jlfm79.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271967/VR_08238_qufiuf.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271973/VR_08240_adbnbz.webp',
+      ],
     },
     {
       slug: 'best-physique',
@@ -87,6 +112,14 @@ export const siteConfig = {
       extraFields: [],
       order: 4,
       active: true,
+      gallery: [
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271868/VR_08532_txvcag.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271857/VR_08535_wypnqb.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271831/VR_08533_ccrkov.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271807/VR_08534_dwxrf7.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271751/VR_08537_zrxb8o.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271705/VR_08539_nu5e6r.webp',
+      ],
     },
     {
       slug: 'tfi-junior',
@@ -102,6 +135,15 @@ export const siteConfig = {
       extraFields: ['guardianName', 'kidsAge'],
       order: 5,
       active: true,
+      gallery: [
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272152/VR_08211_chjmwm.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272223/VR_08217_mt0oea.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272085/VR_08200_iarm7k.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272142/VR_08205_kvgowm.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272090/VR_08201_nzglp3.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272126/VR_08203_r3ajkr.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272114/VR_08202_kjsvc0.webp',
+      ],
     },
     {
       slug: 'dance-emperor',
@@ -117,6 +159,11 @@ export const siteConfig = {
       extraFields: [],
       order: 6,
       active: true,
+      gallery: [
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272116/VR_08276_gucahr.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271882/VR_08278_bhb69m.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775272086/VR_08274_lsa4gu.webp',
+      ],
     },
     {
       slug: 'rap-emperor',
@@ -132,6 +179,13 @@ export const siteConfig = {
       extraFields: [],
       order: 7,
       active: true,
+      gallery: [
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271650/VR_08602_phq5ol.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271608/VR_08575_dfnzeo.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271695/VR_08553_nnfmtz.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271607/VR_08591_bnkuct.webp',
+        'https://res.cloudinary.com/dmxhjifpo/image/upload/v1775271601/VR_08572_b6qd7e.webp',
+      ],
     },
     {
       slug: 'business-excellence',
@@ -147,6 +201,7 @@ export const siteConfig = {
       extraFields: ['companyName'],
       order: 8,
       active: true,
+      gallery: [],
     },
   ],
 
@@ -246,28 +301,7 @@ export const siteConfig = {
   ],
 
   gallery: {
-    photos: [
-      { url: '/images/Gallery-1.webp', caption: '' },
-      { url: '/images/Gallery-2P.webp', caption: '' },
-      { url: '/images/Gallery-3.webp', caption: '' },
-      { url: '/images/Gallery-4.webp', caption: '' },
-      { url: '/images/Gallery-5.webp', caption: '' },
-      { url: '/images/Gallery-6.webp', caption: '' },
-      { url: '/images/Gallery-7.webp', caption: '' },
-      { url: '/images/Gallery-8.webp', caption: '' },
-      { url: '/images/Gallery-9.webp', caption: '' },
-      { url: '/images/Gallery-10.webp', caption: '' },
-      { url: '/images/Gallery-11.webp', caption: '' },
-      { url: '/images/Gallery-12.webp', caption: '' },
-      { url: '/images/Gallery-13.webp', caption: '' },
-      { url: '/images/Gallery-14.webp', caption: '' },
-      { url: '/images/Gallery-15.webp', caption: '' },
-      { url: '/images/Gallery-16.webp', caption: '' },
-      { url: '/images/Gallery-17.webp', caption: '' },
-      { url: '/images/image6.webp', caption: '' },
-      { url: '/images/image7.webp', caption: '' },
-      { url: '/images/Gallery-18.webp', caption: '' },
-    ],
+    photos: [] as { url: string; caption?: string }[],
     videos: [
       { youtubeId: 'https://www.youtube.com/shorts/lkFbYC18Gt4', title: 'TFI 2025 Highlights' },
     ],
@@ -302,7 +336,7 @@ export const siteConfig = {
     defaultDescription: "Register for India's most dynamic talent platform. 8 categories including modeling, dance, rap, fitness and business excellence across 6 cities.",
     defaultOgImage: '/og-default.jpg',
     twitterHandle: '@Officil_TFI',
-    siteUrl: 'https://trendfusionindia.com',
+    siteUrl: 'https://www.trendfusionindia.com',
   },
 }
 
