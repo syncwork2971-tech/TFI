@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Trend Fusion India
 
-## Getting Started
+A premium e-commerce and registration platform for **Trend Fusion India**, built with modern web technologies for a seamless, high-performance user experience.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Premium UI/UX:** Built with Next.js 14, Tailwind CSS, and Framer Motion for smooth animations and transitions.
+- **Dynamic Registrations:** Multi-step city and category-based registration flows.
+- **Secure Payments:** Integrated with Razorpay for safe transactions.
+- **Automated Workflows:** Registrations/Contacts logged to Google Sheets and Firebase.
+- **Email Notifications:** Instant transactional emails via Resend.
+- **Optimized Media:** High-performance image delivery via Cloudinary.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Folder Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/`: **Next.js App Router.** Contains all frontend pages and backend API routes.
+- `components/`: **UI Components.**
+  - `home/`: Sections for the main landing page.
+  - `registration/`: Logic and UI for the multi-step registration & payment process.
+  - `layout/`: Global elements like Navbar, Footer, and Ticker.
+  - `shared/`: Generic UI components (Cards, Buttons, etc.).
+- `lib/`: **Logic & Config.**
+  - `site.config.ts`: **Central Configuration.** Edit this to change site content/prices.
+  - `firebase-admin.ts`, `razorpay.ts`, `resend.ts`: Service initializations.
+- `public/`: Static assets and local images.
+- `scripts/`: Development utility scripts (e.g., image compression).
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 1. Prerequisites
+- Node.js 18+ 
+- npm / yarn / pnpm
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 2. Local Setup
+1. Clone the repository.
+2. Install dependencies: `npm install`
+3. Set up environment: Copy `.env.example` to `.env.local` and fill in credentials.
+4. Start dev server: `npm run dev`
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📖 Complete Documentation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For a full-fledged guide on how to update site content, manage prices, and handle infrastructure, please refer to the:
+
+👉 **[HANDOVER_GUIDE.md](./HANDOVER_GUIDE.md)**
+
+---
+
+## 📄 License
+
+Internal use only for **Trend Fusion India**. All rights reserved.

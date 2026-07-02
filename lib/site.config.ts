@@ -309,7 +309,7 @@ export const siteConfig = {
 
   footer: {
     tagline: 'Where Talent, Fashion & Business Converge',
-    copyrightText: '© 2026 Trend Fusion India. All rights reserved.',
+    copyrightText: '© 2026 Trend Fusion India powered by ICONIC MULTIMEDIA. All rights reserved.',
     socialLinks: {
       facebook: 'https://www.facebook.com/OfficialTFI/',
       instagram: 'https://www.instagram.com/officialtrendfusionindia/',
