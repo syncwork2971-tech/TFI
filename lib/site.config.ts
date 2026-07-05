@@ -105,7 +105,7 @@ export const siteConfig = {
       shortDesc: 'Fitness competition celebrating the best physique across India.',
       description: 'The Best Physique competition celebrates discipline, dedication, and physical excellence. Compete on a national stage and showcase the result of your hard work and commitment to fitness.',
       image: '/images/TFI_BestPhysique.webp',
-      price: 200000,
+      price: 300000,
       ageGroup: '18–45 years',
       eligibility: 'All genders welcome',
       gender: 'Any',
