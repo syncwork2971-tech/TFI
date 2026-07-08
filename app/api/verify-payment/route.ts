@@ -60,6 +60,7 @@ export async function POST(req: Request) {
       kidAge: notes.kidAge || null,
       kidGender: notes.kidGender || null,
       companyName: notes.companyName || null,
+      weight: notes.weight || null,
       amount: Number(order.amount) || 0,
       amountDisplay,
       razorpayOrderId: razorpay_order_id,

@@ -52,6 +52,12 @@ export async function POST(req: Request) {
       }
     }
 
+    if (category === 'best-physique') {
+      if (!parsed.data.weight) {
+        return NextResponse.json({ error: 'Weight is required for Best Physique' }, { status: 400 })
+      }
+    }
+
     // Create Razorpay order with PRICE FROM SERVER
     const order = await razorpay.orders.create({
       amount: categoryConfig.price, // paise — from siteConfig
@@ -74,6 +80,8 @@ export async function POST(req: Request) {
         kidGender: parsed.data.kidGender ?? '',
         // Business Excellence
         companyName: parsed.data.companyName ?? '',
+        // Best Physique
+        weight: parsed.data.weight ?? '',
       },
     })
 

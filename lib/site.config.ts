@@ -109,7 +109,7 @@ export const siteConfig = {
       ageGroup: '18–45 years',
       eligibility: 'All genders welcome',
       gender: 'Any',
-      extraFields: [],
+      extraFields: ['weight'],
       order: 4,
       active: true,
       gallery: [
@@ -256,14 +256,14 @@ export const siteConfig = {
       publication: 'Deccan Chronicle',
       url: 'https://www.deccanchronicle.com/lifestyle/trend-fusion-india-launches-as-indias-first-national-fusion-talent-platform-1931370',
       image: '/images/image2.jpg',
-      date: 'December 2024',
+      date: '2026',
     },
     {
       title: 'Grand curtain raiser event of Trend Fusion India TFI Hyderabad',
       publication: 'Ragalahari',
       url: 'https://www.ragalahari.com/localevents/189137/grand-curtain-raiser-event-of-trend-fusion-india-tfi-hyderabad.aspx',
       image: '/images/image3.jpg',
-      date: 'September 2024',
+      date: '2026',
     },
   ],
 
@@ -288,13 +288,13 @@ export const siteConfig = {
   updates: [
     {
       title: 'Registrations now open for Hyderabad',
-      date: 'March 2026',
+      date: '2026',
       image: '/images/Logo_TFI.png',
       link: '/cities/hyderabad',
     },
     {
-      title: 'Dance Emperor auditions in Mumbai',
-      date: 'April 2026',
+      title: 'Dance Emperor auditions in Hyderabad',
+      date: '2026',
       image: '/images/Logo_TFI.png',
       link: '/categories/dance-emperor',
     },

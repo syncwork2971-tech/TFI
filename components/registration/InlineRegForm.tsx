@@ -40,6 +40,7 @@ export default function InlineRegForm({ defaultCategorySlug = '', defaultCitySlu
 
   const isJunior = category === 'tfi-junior';
   const isBusiness = category === 'business-excellence';
+  const isBestPhysique = category === 'best-physique';
 
   const loadRazorpay = (): Promise<boolean> => {
     return new Promise((resolve) => {
@@ -78,6 +79,8 @@ export default function InlineRegForm({ defaultCategorySlug = '', defaultCitySlu
         kidGender: formData.get('kidGender') as string || undefined,
         // Business Excellence
         companyName: formData.get('companyName') as string || undefined,
+        // Best Physique
+        weight: formData.get('weight') as string || undefined,
       };
 
       const orderRes = await fetch('/api/create-order', {
@@ -323,6 +326,14 @@ export default function InlineRegForm({ defaultCategorySlug = '', defaultCitySlu
             <div className="space-y-2">
               <label className="text-sm font-accent tracking-wider text-muted uppercase">Company Name</label>
               <input type="text" name="companyName" className="w-full bg-background border border-border p-3 rounded text-white focus:outline-none focus:border-gold transition-colors" required />
+            </div>
+          )}
+
+          {/* ─── Best Physique: Weight ─── */}
+          {isBestPhysique && (
+            <div className="space-y-2">
+              <label className="text-sm font-accent tracking-wider text-muted uppercase">Weight (in kg)</label>
+              <input type="number" name="weight" min="30" max="250" placeholder="e.g. 70" className="w-full bg-background border border-border p-3 rounded text-white focus:outline-none focus:border-gold transition-colors" required />
             </div>
           )}
 

@@ -5,11 +5,16 @@ export async function appendToSheet(data: Record<string, unknown>) {
   }
 
   try {
-    await fetch(process.env.GOOGLE_SCRIPT_URL, {
+    const response = await fetch(process.env.GOOGLE_SCRIPT_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data),
     })
+
+    if (!response.ok) {
+      const text = await response.text()
+      console.error(`Google Sheets HTTP error ${response.status}: ${text.slice(0, 500)}`)
+    }
   } catch (err) {
     console.error('Google Sheets append failed:', err)
     // Never throw — sheet failure must not break payment flow

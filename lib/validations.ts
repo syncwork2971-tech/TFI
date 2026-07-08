@@ -17,6 +17,8 @@ export const registrationSchema = z.object({
   kidGender: z.enum(['Male', 'Female', 'Other']).optional(),
   // Business Excellence
   companyName: z.string().optional(),
+  // Best Physique
+  weight: z.string().optional(),
 })
 
 export type RegistrationFormData = z.infer<typeof registrationSchema>

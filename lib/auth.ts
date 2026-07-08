@@ -26,3 +26,21 @@ export async function getSessionEmail() {
 export async function clearSessionCookie() {
   cookies().delete(SESSION_COOKIE_NAME)
 }
+
+// ─── ADMIN CONFIGURATION (Environment-driven, Server-Side Only) ───
+export function checkIsAdmin(email: string) {
+  const envEmails = process.env.ADMIN_EMAILS || 'ayaanmalikbboy@gmail.com'
+  const adminEmails = envEmails.split(',').map(e => e.trim().toLowerCase())
+  return adminEmails.includes(email.trim().toLowerCase())
+}
+
+export function checkIsAdminCredentials(email: string, phone: string) {
+  const envEmails = process.env.ADMIN_EMAILS || 'ayaanmalikbboy@gmail.com'
+  const envPhones = process.env.ADMIN_PHONES || '7095401085'
+  
+  const adminEmails = envEmails.split(',').map(e => e.trim().toLowerCase())
+  const adminPhones = envPhones.split(',').map(p => p.trim())
+  
+  const index = adminEmails.indexOf(email.trim().toLowerCase())
+  return index !== -1 && adminPhones[index] === phone.trim()
+}
