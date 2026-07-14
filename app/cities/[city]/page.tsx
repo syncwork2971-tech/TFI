@@ -62,7 +62,7 @@ export default function CityDetail({ params }: { params: { city: string } }) {
                 </div>
                 <div>
                   <h4 className="font-accent tracking-widest text-sm text-muted mb-1">AUDITION DATE</h4>
-                  <p className="text-white text-lg font-medium">To Be Announced</p>
+                  <p className="text-white text-lg font-medium">{city.auditionDate || 'To Be Announced'}</p>
                 </div>
              </div>
              <div className="flex items-start gap-4">
@@ -71,7 +71,7 @@ export default function CityDetail({ params }: { params: { city: string } }) {
                 </div>
                 <div>
                   <h4 className="font-accent tracking-widest text-sm text-muted mb-1">VENUE</h4>
-                  <p className="text-white text-lg font-medium">Coming Soon</p>
+                  <p className="text-white text-lg font-medium">{city.venue || 'Coming Soon'}</p>
                 </div>
              </div>
           </div>

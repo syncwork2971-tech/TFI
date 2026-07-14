@@ -206,12 +206,12 @@ export const siteConfig = {
   ],
 
   cities: [
-    { slug: 'hyderabad', name: 'Hyderabad', image: '/images/hyderabad.webp', order: 1, active: true },
-    { slug: 'mumbai', name: 'Mumbai', image: '/images/mumbai.webp', order: 2, active: true },
-    { slug: 'delhi', name: 'Delhi', image: '/images/delhi.webp', order: 3, active: true },
-    { slug: 'goa', name: 'Goa', image: '/images/goa.webp', order: 4, active: true },
-    { slug: 'bangalore', name: 'Bangalore', image: '/images/banglore.webp', order: 5, active: true },
-    { slug: 'kolkata', name: 'Kolkata', image: '/images/kolkata.webp', order: 6, active: true },
+    { slug: 'hyderabad', name: 'Hyderabad', image: '/images/hyderabad.webp', order: 1, active: true, auditionDate: '19 July 2026', venue: 'Radisson Hyderabad Gachibowli' },
+    { slug: 'mumbai', name: 'Mumbai', image: '/images/mumbai.webp', order: 2, active: true, auditionDate: 'To Be Announced', venue: 'Coming Soon' },
+    { slug: 'delhi', name: 'Delhi', image: '/images/delhi.webp', order: 3, active: true, auditionDate: 'To Be Announced', venue: 'Coming Soon' },
+    { slug: 'goa', name: 'Goa', image: '/images/goa.webp', order: 4, active: true, auditionDate: 'To Be Announced', venue: 'Coming Soon' },
+    { slug: 'bangalore', name: 'Bangalore', image: '/images/banglore.webp', order: 5, active: true, auditionDate: 'To Be Announced', venue: 'Coming Soon' },
+    { slug: 'kolkata', name: 'Kolkata', image: '/images/kolkata.webp', order: 6, active: true, auditionDate: 'To Be Announced', venue: 'Coming Soon' },
   ],
 
   hero: {
@@ -287,8 +287,8 @@ export const siteConfig = {
 
   updates: [
     {
-      title: 'Registrations now open for Hyderabad',
-      date: '2026',
+      title: 'Trend Fusion India Auditions Hyderabad',
+      date: '19 July 2026',
       image: '/images/Logo_TFI.png',
       link: '/cities/hyderabad',
     },
