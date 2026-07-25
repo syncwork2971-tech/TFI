@@ -7,6 +7,7 @@ import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import { RegistrationProvider } from "@/components/registration/RegistrationContext";
 import RegistrationModal from "@/components/registration/RegistrationModal";
+import { headers } from "next/headers";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -48,6 +49,9 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const headersList = headers();
+  const isMaintenance = headersList.get('x-maintenance') === 'true';
+
   return (
     <html lang="en">
       <head>
@@ -69,15 +73,21 @@ export default function RootLayout({
       <body
         className={`${cormorant.variable} ${dmSans.variable} ${bebasNeue.variable} antialiased`}
       >
-        <RegistrationProvider>
-          <Header />
-          <main className="min-h-screen pt-20">
+        {isMaintenance ? (
+          <main className="min-h-screen">
             {children}
           </main>
-          <Footer />
-          <WhatsAppButton />
-          <RegistrationModal />
-        </RegistrationProvider>
+        ) : (
+          <RegistrationProvider>
+            <Header />
+            <main className="min-h-screen pt-20">
+              {children}
+            </main>
+            <Footer />
+            <WhatsAppButton />
+            <RegistrationModal />
+          </RegistrationProvider>
+        )}
       </body>
     </html>
   );

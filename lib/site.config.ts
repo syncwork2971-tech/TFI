@@ -2,6 +2,14 @@
 // ⚠️  ALL PRICES ARE IN PAISE (₹1 = 100 paise)
 
 // ────────────────────────────────────────────────────────────────────────────
+// 🔧  MAINTENANCE MODE CONFIGURATION — set `enabled: true` to turn on maintenance mode
+// ────────────────────────────────────────────────────────────────────────────
+export const maintenanceConfig = {
+  enabled: true, // Toggle to true to lock the site, or false to unlock
+  message: "We are currently carrying out system upgrades to improve our platform. Trend Fusion India will be back online shortly. Thank you for your patience!",
+};
+
+// ────────────────────────────────────────────────────────────────────────────
 // 🎬  REGISTRATIONS TICKER — set `enabled: false` to hide the top strip
 // ────────────────────────────────────────────────────────────────────────────
 export const tickerConfig = {
