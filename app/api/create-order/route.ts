@@ -91,3 +91,16 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Failed to create order' }, { status: 500 })
   }
 }
+
+export async function GET(req: Request) {
+  try {
+    const ip = req.headers.get('x-forwarded-for') ?? '127.0.0.1'
+    // Hit Redis with a dummy ping key to keep it active
+    const { success } = await ratelimit.limit(`${ip}_ping`)
+    return NextResponse.json({ status: 'ok', redis: 'active', limitPassed: success })
+  } catch (error) {
+    console.error('Ping Redis error:', error)
+    return NextResponse.json({ status: 'error', error: String(error) }, { status: 500 })
+  }
+}
+

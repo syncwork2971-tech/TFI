@@ -9,6 +9,25 @@ export function middleware(request: NextRequest) {
     const url = request.nextUrl.clone();
     const pathname = url.pathname;
 
+    // Check for bypass via query parameter or cookie
+    const hasBypassParam = request.nextUrl.searchParams.get('bypass') === 'admin';
+    const hasBypassCookie = request.cookies.get('maintenance_bypass')?.value === 'true';
+
+    if (hasBypassParam || hasBypassCookie) {
+      const response = NextResponse.next();
+      if (hasBypassParam && !hasBypassCookie) {
+        response.cookies.set('maintenance_bypass', 'true', {
+          path: '/',
+          maxAge: 60 * 60 * 24 * 7, // 7 days bypass
+          httpOnly: true,
+          secure: process.env.NODE_ENV === 'production',
+          sameSite: 'lax',
+        });
+      }
+      return response;
+    }
+
+
     // 1. Exclude Next.js internals, static files, and public assets
     // These need to load so the maintenance page styling/images work.
     const isStaticAsset =
