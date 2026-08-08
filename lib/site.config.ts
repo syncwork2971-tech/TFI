@@ -5,7 +5,7 @@
 // 🔧  MAINTENANCE MODE CONFIGURATION — set `enabled: true` to turn on maintenance mode
 // ────────────────────────────────────────────────────────────────────────────
 export const maintenanceConfig = {
-  enabled: true, // Toggle to true to lock the site, or false to unlock
+  enabled: false, // Toggle to true to lock the site, or false to unlock
   message: "We are currently carrying out system upgrades to improve our platform. Trend Fusion India will be back online shortly. Thank you for your patience!",
 };
 
