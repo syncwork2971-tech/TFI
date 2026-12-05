@@ -251,7 +251,7 @@ export const siteConfig = {
   },
 
   stats: [
-    { label: 'Categories', value: 6, suffix: '' },
+    { label: 'Categories', value: 5, suffix: '' },
     { label: 'Titles', value: 8, suffix: '' },
     { label: 'Cities', value: 6, suffix: '' },
     { label: 'Participants', value: 500, suffix: '+' },

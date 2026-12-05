@@ -35,7 +35,7 @@ export default function AboutPreview() {
           {/* Right Poster Image */}
           <div className="order-1 lg:order-2 relative aspect-[3/4] md:aspect-[4/3] w-full max-w-md mx-auto lg:max-w-none rounded overflow-hidden group">
             <Image
-              src="/images/Universal.webp"
+              src="https://res.cloudinary.com/dmxhjifpo/image/upload/v1796460314/Trend_Fusion_India__Grand_Finale_xcyrva.png"
               alt="Trend Fusion India Universal Poster"
               fill
               className="object-contain transition-transform duration-1000 group-hover:scale-105"
